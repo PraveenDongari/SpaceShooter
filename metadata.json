@@ -1,0 +1,6 @@
+{
+  "name": "Orbital Arcade",
+  "description": "Minimal browser-based 2D shooting game platform featuring Space Shooter with wave progression, boss battles, daily challenges, and local progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

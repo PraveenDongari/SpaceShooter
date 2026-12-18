@@ -1,0 +1,60 @@
+import type { GameDefinition } from '../types/game';
+
+export const GAME_CATALOG: GameDefinition[] = [
+  {
+    id: 'space-shooter',
+    title: 'Space Shooter',
+    subtitle: 'Top-down orbital interceptor with waves, dreadnought bosses, and endless survival.',
+    status: 'playable',
+    genre: 'Top-Down Shooter',
+    controlsSummary: 'WASD / Arrows · Space / Click · Touch Pad',
+  },
+  {
+    id: 'zombie-survival',
+    title: 'Zombie Survival',
+    subtitle: 'Hold the perimeter against escalating undead hordes with weapon drops.',
+    status: 'coming_soon',
+    genre: 'Arena Survival',
+    controlsSummary: 'Planned Release',
+  },
+  {
+    id: 'tank-battle',
+    title: 'Tank Battle',
+    subtitle: 'Armored tactical duels with ricochet shells and destructible cover.',
+    status: 'coming_soon',
+    genre: 'Tactical Shooter',
+    controlsSummary: 'Planned Release',
+  },
+  {
+    id: 'arena-shooter',
+    title: 'Arena Shooter',
+    subtitle: 'Fast-paced 360-degree twin-stick combat inside compact sectors.',
+    status: 'coming_soon',
+    genre: 'Twin-Stick',
+    controlsSummary: 'Planned Release',
+  },
+  {
+    id: 'bullet-hell',
+    title: 'Bullet Hell',
+    subtitle: 'Precision hitbox weaving through geometric projectile patterns.',
+    status: 'coming_soon',
+    genre: 'Danmaku',
+    controlsSummary: 'Planned Release',
+  },
+  {
+    id: 'target-shooting',
+    title: 'Target Shooting',
+    subtitle: 'High-speed accuracy drills with combo timers and moving plates.',
+    status: 'coming_soon',
+    genre: 'Precision',
+    controlsSummary: 'Planned Release',
+  },
+  {
+    id: 'alien-invasion',
+    title: 'Alien Invasion',
+    subtitle: 'Classic formation defense against descending bio-mechanical fleets.',
+    status: 'coming_soon',
+    genre: 'Fixed Shooter',
+    controlsSummary: 'Planned Release',
+  },
+];
